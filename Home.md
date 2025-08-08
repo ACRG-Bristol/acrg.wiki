@@ -16,7 +16,7 @@ The ACRG has also developed code to generate much of this raw data that is requi
 This folder contains functions to create boundary condition 'curtain' files from various sources. These can be standardised directly into `openghg`, using the `standardise_bc` function. Options include:
 
 - `BC_CAMS.py` contains functions to create boundary conditions from ECMWF [CAMS data](https://www.ecmwf.int/en/forecasts/dataset/cams-global-reanalysis). The raw data is stored in the shared area on Blue Pebble, and this functions reads it in to make netCDF boundary conditions. 
-- `BC_py12box.py` creates boundary conditions from the [AGAGE 12-box model](https://github.com/[mrghg/py12box_agage](https://github.com/mrghg/py12box_agage)
+- `BC_py12box.py` creates boundary conditions from the [AGAGE 12-box model](https://github.com/mrghg/py12box_agage)
 - `make_mean_baseline_obs_BC.py` creates boundary conditions based on data from Mace Head, when the wind direction is from the 'clean sector' (180 to 300 degrees). 
 - `MOZART.py` and `MOZART_BC.py` create boundary conditions from [MOZART](https://www2.acom.ucar.edu/gcm/mozart), NCAR's Model for OZone and Related chemical Tracers. 
 - `climatology.py` contains helper functions to add climatology to boundary conditions, and `timevarying_BC.py` does similarly. 
