@@ -82,7 +82,7 @@ Some useful functions to help with standardising timeseries data.
 This section outlines the key steps to running an inversion in a new domain. 
 
 1. Make sure the domain definition is in the `openghg_defs' repository, and that the sites and species used are also defined. 
-2. Ensure that the relevant country file exists (these are generally in `/group/chem/acrg/LPDM/countries`. For inversions, you may also need a land-sea file (see `acrg/make_landsea.py`) and an outer regions file (`acrg/make_InTEM_outer_regions.py`). 
+2. Ensure that the relevant country file exists (these are generally in `/group/chem/acrg/LPDM/countries`). If you need to make a new countryfile, use the code in `countrymask.py`. For inversions, you may also need a land-sea file (see `acrg/make_landsea.py`) and an outer regions file (`acrg/make_InTEM_outer_regions.py`). 
 3. Make a suitable prior flux file for your domain. This could be done from EDGAR, or any of the other data sources in `name/emissions_helpfuncs.py`, or just a flat prior (e.g. `name/flat_flux_box_model_pop.py`). 
 4. Make appropriate boundary conditions for your domain. There are a number of options for this in the `BC` folder. 
 5. If you are using a countryfile with new regions, or intend to make custom region groupings (such as NorthWest Europe), modify the `configs/regions_info.json` file in the `fluxy` repo, and the `paris_regions_dict` in `openghg_inversions/postprocessing/countries.py`. 
