@@ -11,7 +11,7 @@ The code for the ACRG's inverse modelling system, RHIME, can be found in the [`o
 
 The ACRG has also developed code to generate much of this raw data that is required to run inversions. This includes creating prior fluxes, boundary conditions and country masks. This repository contains lots of the code to do this, as well as some legacy code from the pre-openGHG setup. This wiki will describe what is in this repository and how to use it, and also outlines the steps needed to set up a new inversion domain. 
 
-### BC
+### `BC`
 
 This folder contains functions to create boundary condition 'curtain' files from various sources. These can be standardised directly into `openghg`, using the `standardise_bc` function. Options include:
 
@@ -21,19 +21,19 @@ This folder contains functions to create boundary condition 'curtain' files from
 - `MOZART.py` and `MOZART_BC.py` create boundary conditions from [MOZART](https://www2.acom.ucar.edu/gcm/mozart), NCAR's Model for OZone and Related chemical Tracers. 
 - `climatology.py` contains helper functions to add climatology to boundary conditions, and `timevarying_BC.py` does similarly. 
 
-### config
+### `config`
 
 This is a folder containing setup and config files for the repository. Once this has been setup correctly (by copying the `paths_default.yaml` file to `/acrg/config/paths.yaml` and replacing it with system-specific values), this folder should not be touched!
 
-### grid
+### `grid`
 
 This contains a number of helper functions for working with data on a latitude-longitude grid, including functions to coarsen a grid, regrid one grid to another, or determine the areas of cells in a grid. 
 
-### hbmcmc
+### `hbmcmc`
 
 This contains the old HBMCMC inversion code. This has largely been superceded by the code in `openghg_inversions`. 
 
-### name
+### `name`
 
 This folder contains a mixture of various functions, covering fluxes, basis functions, and footprints. 
 
@@ -45,27 +45,27 @@ This folder contains a mixture of various functions, covering fluxes, basis func
 - `process.py` and `process_HiTRes.py` both contain functions to process raw NAME output files into footprint files. These have now been moved into the [`NAME_processsing`](https://github.com//ACRG-Bristol/NAME_processing) repository.
 - `topog.py` reads NAME topography files.  
 
-### obs
+### `obs`
 
 This folder contains data and scripts to pull observational data from GCWerks and other sources, and process it into a standardised form. This has since been superceded by the `openghg` repository. 
 
-### paris_formatting
+### `paris_formatting`
 
 Code for formatting inversion outputs into the `PARIS` output format, for use in `fluxy`. This functionality has been merged into `openghg_inversions`. 
 
-### satellite
+### `satellite`
 
-Honestly I have no idea what this does
+Code for processing and analysing data from satellites such as TROPOMI and GOSAT, or column data from the TCCON network. 
 
-### scripts
+### `scripts`
 
 Largely scripts to run inversions for the PARIS project. 
 
-### tdmcmc
+### `tdmcmc`
 
 Fortran code used to run the TDMCMC inversions. 
 
-### time
+### `time`
 
 Some useful functions to help with standardising timeseries data.
 
